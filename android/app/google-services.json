@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "656358253549",
+    "project_id": "afrilogis",
+    "storage_bucket": "afrilogis.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:656358253549:android:4a8032090d4d1ca242bde4",
+        "android_client_info": {
+          "package_name": "com.example.afrilogis_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyArlNzXZJMikFzzPbMfkhdJBLimAhmbEEY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
